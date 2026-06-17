@@ -1,0 +1,9 @@
+{
+    "name": "tiktok-transcript-scraper-examples",
+    "version": "1.0.0",
+    "description": "Code examples for the TikTok Transcript Scraper on Apify",
+    "type": "module",
+    "scripts": { "start": "node examples/quickstart.js" },
+    "dependencies": { "apify-client": "^2.9.0" },
+    "license": "MIT"
+}
